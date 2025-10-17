@@ -1,0 +1,13 @@
+# Copy this to .env and fill in your actual values
+
+# Telegram Bot Token (Get this from @BotFather)
+TELEGRAM_BOT_TOKEN=your_bot_token_here
+
+# Optional: External Medical AI API Key
+MEDICAL_AI_API_KEY=your_api_key_here
+
+# Database URL (SQLite by default)
+DATABASE_URL=sqlite:///medical_bot.db
+
+# Logging Level
+LOG_LEVEL=INFO
